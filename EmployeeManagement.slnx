@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="EM.Common/EM.Common.csproj" Id="d3a37aaa-8734-4f62-9037-46edc3dce115" />
+  <Project Path="EM.Contracts/EM.Contracts.csproj" Id="a3b5d632-5637-40d3-939a-5fcd0e6ffcc0" />
+  <Project Path="EM.Model/EM.Model.csproj" Id="797b79f3-f220-451b-9f06-dd589c9f2cf5" />
+  <Project Path="EM.ServiceLogic/EM.ServiceLogic.csproj" Id="f6605704-3cc6-4d96-bb0a-bbfeb20e0b37" />
+  <Project Path="EM.UI/EM.UI.csproj" Id="90465a66-6292-4595-8b0c-2c1f9ea0cbdd" />
+  <Project Path="EM.WebAPI/EM.WebAPI.csproj" />
+</Solution>
