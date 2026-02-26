@@ -30,18 +30,18 @@ namespace EM.ServiceLogic
         }
         public EmResponse GetEmployeeById(int id)
         {
-            var entity = _database.GetById(id);
+            var EmployeeResponse = _database.GetById(id);
 
             
-            if (entity == null) return null;
+            if (EmployeeResponse == null) return null;
 
             
             return new EmResponse
             {
-                Id = entity.Id,
-                Name = entity.Name,
-                Department = entity.Department,
-                Salary = entity.Salary
+                Id = EmployeeResponse.Id,
+                Name = EmployeeResponse.Name,
+                Department = EmployeeResponse.Department,
+                Salary = EmployeeResponse.Salary
             };
         }
     }

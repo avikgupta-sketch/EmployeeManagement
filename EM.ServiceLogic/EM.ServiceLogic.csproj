@@ -7,7 +7,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\EM.Common\EM.Common.csproj" />
     <ProjectReference Include="..\EM.Contracts\EM.Contracts.csproj" />
     <ProjectReference Include="..\EM.Model\EM.Model.csproj" />
   </ItemGroup>
